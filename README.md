@@ -12,7 +12,7 @@ Which players should Real Madrid have signed in summer 2026? An n8n workflow wit
 
 [![Live demo: recommended signings for Real Madrid's summer 2026 window](https://raw.githubusercontent.com/stephandanler/transfer-decision-ai/main/docs/img/demo.gif)](https://stephandanler.github.io/transfer-decision-ai/)
 
-- **Design:** guardrails sit in code, not in prompts. Every AI signal needs a source, and a person approves it.
+- **Design:** guardrails sit in code, not in prompts. An AI "yes" counts only with a source, and a person approves what it changes.
 - **Evaluation:** 24 pre-registered cases, 97 runs, blind scoring. No invented facts, against four from a single prompt. The first version was less complete than that prompt, and the write-up says why.
 - **Result:** a plan for three positions within €225m that anyone can stress-test in the browser.
 
