@@ -8,7 +8,7 @@ My background is M&A and corporate finance. I am studying for an MSc in Manageme
 
 ### [Transfer decisions with an AI workflow](https://github.com/stephandanler/transfer-decision-ai)
 
-Which players should Real Madrid have signed in summer 2026? An n8n workflow with Claude, backtested on data up to 1 June 2026.
+Which players should Real Madrid have signed in summer 2026? An n8n workflow with Claude, backtested on data up to 1 June 2026. This was my individual final assignment for the course *Gen AI for Business* in my Master's at WHU.
 
 [![Live demo: recommended signings for Real Madrid's summer 2026 window](https://raw.githubusercontent.com/stephandanler/transfer-decision-ai/main/docs/img/demo.gif)](https://stephandanler.github.io/transfer-decision-ai/)
 
