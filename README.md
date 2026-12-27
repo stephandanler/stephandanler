@@ -1,6 +1,6 @@
 # Stephan Danler
 
-I use AI to build products and to make business decisions easier to check. Ex M&A and corporate finance, MSc in Management @ WHU Otto Beisheim School of Management.
+I use AI to build products and facilitate business operations. Ex M&A and corporate finance, MSc in Management @ WHU Otto Beisheim School of Management.
 
 ## Projects
 
