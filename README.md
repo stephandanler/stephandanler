@@ -8,7 +8,7 @@ I use AI to build products and facilitate business operations. Ex M&A and corpor
 
 A free German-language course that shows ChatGPT, Claude and Gemini side by side. Built alone and without a programming background: market analysis, a survey with 63 responses, course, platform and launch.
 
-[![Tour of KI Atlas](https://raw.githubusercontent.com/stephandanler/ki-atlas/main/images/tour.gif)](https://github.com/stephandanler/ki-atlas)
+[![Tour of KI Atlas](https://raw.githubusercontent.com/stephandanler/ki-atlas/main/images/tour.webp)](https://github.com/stephandanler/ki-atlas)
 
 - **What worked:** the side-by-side comparison, the strongest feature in the survey at 8.2 out of 10.
 - **What did not:** reaching people outside my own network. I set a deadline, stopped selling and made the course free.
@@ -20,7 +20,7 @@ A free German-language course that shows ChatGPT, Claude and Gemini side by side
 
 Which players should Real Madrid have signed in summer 2026? An n8n workflow with Claude, backtested on data up to 1 June 2026. Individual final assignment for the course *Gen AI for Business* at WHU.
 
-[![Live demo: recommended signings for Real Madrid's summer 2026 window](https://raw.githubusercontent.com/stephandanler/transfer-decision-ai/main/docs/img/demo.gif)](https://stephandanler.github.io/transfer-decision-ai/)
+[![Live demo: recommended signings for Real Madrid's summer 2026 window](https://raw.githubusercontent.com/stephandanler/transfer-decision-ai/main/docs/img/demo.webp)](https://stephandanler.github.io/transfer-decision-ai/)
 
 - **Design:** the model reads the evidence, code does the numbers, a person decides.
 - **Evaluation:** 24 pre-registered cases, 97 runs, blind scoring. No invented facts, against four from a single prompt. The first version was less complete than that prompt, and the write-up says why.
